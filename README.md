@@ -6,3 +6,7 @@
 
 项目占位，尚未开始开发。
 
+## 项目文档
+
+- [交互式芯片制造动画调研与实现方案](docs/interactive-chip-journey.md)
+- [仓库贡献指南](AGENTS.md)
